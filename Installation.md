@@ -1,0 +1,33 @@
+This quick guide will walk you through the BerryBush installation process. First, it's recommended to check [[this page | Scope-and-Limitations]] to ensure that you have a system and Blender version compatible with the addon.
+
+***
+
+1. Download a release [[ here | https://github.com/hayden0729/berrybush/releases ]]. Click on the ZIP containing the addon, **not** either of the "Source code" archives.
+
+<img src="https://github.com/hayden0729/berrybush/blob/main/docs/install-release.png">
+
+2. In Blender, open **Preferences**.
+
+<img src="https://github.com/hayden0729/berrybush/blob/main/docs/install-preferences.png">
+
+3. Navigate to **Add-ons** and click **Install**.
+
+<img src="https://github.com/hayden0729/berrybush/blob/main/docs/install-button.png">
+
+4. Choose the file you downloaded (do not extract it) and click **Install Add-on**.
+
+<img src="https://github.com/hayden0729/berrybush/blob/main/docs/install-file-select.png">
+
+5. Enable BerryBush by searching for it and then ticking the checkbox to the left of its name.
+
+<img src="https://github.com/hayden0729/berrybush/blob/main/docs/install-enable.png">
+
+6. Save your preferences so that the addon will stay enabled the next time you open Blender.
+
+<img src="https://github.com/hayden0729/berrybush/blob/main/docs/install-save-prefs.png">
+
+***
+
+BerryBush is now installed! You can disable it via the checkbox that you used to enable it. To uninstall the addon entirely, you can click **▸** to expand its preferences and then press **Remove**. To install a new version, you can follow these same steps and the old installation will be overwritten.
+
+You can proceed [[ here | Getting-Started ]] to start learning the basics.
