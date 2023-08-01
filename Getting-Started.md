@@ -107,7 +107,15 @@ Our first change will be a simple edit to the pyramid in this background, which 
 
 You can apply these transforms with **Ctrl+A** if you'd like, but that's not necessary for BRRES export.
 
-Now, we'll export the model with our changes. First, we'll use BerryBush's verifier to ensure that our BRRES data is all valid. To open the verifier, press F3 anywhere in Blender and search for **Verify BRRES Settings**. Select the option from the list or press Enter and the verifier options will appear. You can go with the defaults for now, so just click OK, and a message will show up at the bottom of the screen with the verification results. We didn't make many changes, so we should expect that our model will pass every test:
+Now, we'll export the model with our changes. First, we'll use BerryBush's verifier to ensure that our BRRES data is all valid. To open the verifier, press F3 anywhere in Blender and search for **Verify BRRES Settings**. If nothing comes up, enable **Developer Extras** under the Blender preferences:
+
+<img src="https://github.com/hayden0729/berrybush/blob/main/docs/getting-started/1/developer-extras.png">
+
+With that enabled, this is what the search results should look like:
+
+<img src="https://github.com/hayden0729/berrybush/blob/main/docs/getting-started/1/verify-search.png">
+
+Select the option or press Enter and the verifier options will appear. You can go with the defaults for now, so just click OK, and a message will show up at the bottom of the screen with the verification results. We didn't make many changes, so we should expect that our model will pass every test:
 
 <img src="https://github.com/hayden0729/berrybush/blob/main/docs/getting-started/1/verifier-blue.png">
 
