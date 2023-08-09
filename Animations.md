@@ -8,6 +8,8 @@ Both groups rely on the NLA editor for import and export.
 
 When a model is exported, every NLA track on every material and armature object is checked for possible conversion to BRRES. The first strip on the NLA track must be an action strip. Then, if that strip corresponds to some BRRES format, the export process begins for it. A single action can correspond to multiple formats, and BerryBush will automatically split up the animation data. If multiple materials or multiple armature objects have tracks with the same name, their corresponding animations are **merged**. For instance, if two materials both have a track called `Mat Anim`, one material animation called `Mat Anim` will be created with data for both materials. If two armature objects both have a track called `Arm Anim`, one armature animation called `Arm Anim` will be created with data for the union of all of their bones.<sup name="footnote-1-ref">[*](#footnote-1)</sup>
 
+If a single material or object has multiple tracks with the same name, only the bottommost one is used and the rest are ignored.
+
 To see working animation setups, you can import animated models from the original game and check them out in the NLA editor. (This is also just the way to view imported animations in general)
 
 The following example would lead to the creation of three material animations<sup name="footnote-2-ref">[**](#footnote-2)</sup> called `Flash Red` (with data for Mat A), `Flash Green` (with data for Mat B), and `Flash Blue` (with data for both materials):
