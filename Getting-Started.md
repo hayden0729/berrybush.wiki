@@ -71,7 +71,7 @@ Start NSMBW in Dolphin and enter a level that uses our desert background, such a
 
 Along with some other images, this will dump the desert course lightmaps, which are the ones we want as they're the ones that will be applied to our model. You're encouraged to **repeat this process** in the future whenever you want a new set of lightmaps for a new environment.
 
-To see the dump, navigate to **Documents/Dolphin Emulator/Dump/Textures** on your PC. The lightmaps should've been dumped here, plus a few other things. The first 20 images dumped (the spheres with shading) are the only ones that we care about. Everything else can be deleted.
+To see the dump, click **File > Open User Folder** in Dolphin, and then navigate to **Dump/Textures**. The lightmaps should've been dumped here, plus a few other things. The first 20 images dumped (the spheres with shading) are the only ones that we care about. Everything else can be deleted.
 
 <img src="https://github.com/hayden0729/berrybush/blob/main/docs/getting-started/1/dump.png">
 
@@ -89,7 +89,7 @@ Images in imported BRRES files are packed by default, which means that their dat
 
 <img src="https://github.com/hayden0729/berrybush/blob/main/docs/getting-started/1/unpack-options.png">
 
-Note that these are just regular Blender images. If you want to change their external paths after unpacking, you can do so as you would normally. Just know that although the filenames can be whatever you choose, the image names in Blender (which can differ from filenames) must be the lightmap names (without extensions such as `.png`).
+Note that these are just regular Blender images. If you want to change their external paths after unpacking, you can do so as you would normally. Just know that although the filenames can be whatever you choose, the image names in Blender (which are allowed to differ from filenames) must be the lightmap names (without extensions such as `.png`).
 
 Once you've unpacked your lightmap, reload your Blend file or click **Image > Reload** on each image so that they'll be updated in Blender.
 
@@ -135,7 +135,7 @@ Since everything other than that looked good, let's export our model with **File
 
 If you replace the BRRES using BrawlBox, its original name (`bgA_0402.brres`) is preserved, meaning that the name of the file you exported via BerryBush doesn't matter. However, if using another method, ensure that the BRRES in the archive **still has the same name** after replacement. If its name is changed, the game won't be able to locate the model.
 
-**Warning**: You might notice that there's a pretty significant difference in **file size** between the original model (436 KB) and our new one (1.03 MB), even though we hardly changed anything. This is an unfortunate limitation of BerryBush for now. The goal so far has been to release this tool as soon as it might be useful to somebody (with reasonable stability), so file size optimization hasn't been a huge priority yet. NSMBW luckily doesn't use a whole lot of RAM on its own, but the space available in the Wii's memory is still limited, so using several large BerryBush-exported models at once can lead to crashes. Fixing this will be a priority from here on out. Apologies for any inconveniences it causes in the meantime.
+**Warning**: You might notice that there's a pretty significant difference in **file size** between the original model and our new one, even though we hardly changed anything. This is an unfortunate limitation of BerryBush for now. The goal so far has been to release this tool as soon as it might be useful to somebody (with reasonable stability), so file size optimization hasn't been a huge priority yet. NSMBW luckily doesn't use a whole lot of RAM on its own, but the space available in the Wii's memory is still limited, so using several large BerryBush-exported models at once can lead to crashes. Fixing this will be a priority from here on out. Apologies for any inconveniences it causes in the meantime.
 
 Anyway, now that we've exported our edited model, let's check it out ingame. Load up NSMBW on either Dolphin or an actual console, using Riivolution to replace the original background with the new one. If everything went right, you should be able to enter a desert level and see this:
 
@@ -243,7 +243,7 @@ You might be thinking that restarting the game every time you want to edit a mod
 
 **Warning**: Generally, this does not work on console. In that case, [[ RiiFS | https://horizon.miraheze.org/wiki/Loading_Files_Over_the_Internet ]] should be used.
 
-Anyway, let's add some padding to our model to make testing easier. Our last export was 1.03 MB, so let's just double that and go with 2 MB for the goal size. This should be more than enough extra space, so everything will be fine even if we add a ton of stuff to our model. Once we're done making changes, we can re-export with padding disabled to get back our precious Wii memory. We won't be doing that in this tutorial, but it's something to keep in mind.
+Anyway, let's add some padding to our model to make testing easier. Our last export was 1.03 MB (using BerryBush 1.0.0 - may differ in later versions), so let's just double that and go with 2 MB for the goal size. This should be more than enough extra space, so everything will be fine even if we add a ton of stuff to our model. Once we're done making changes, we can re-export with padding disabled to get back our precious Wii memory. We won't be doing that in this tutorial, but it's something to keep in mind.
 
 <img src="https://github.com/hayden0729/berrybush/blob/main/docs/getting-started/1/pad-to.png">
 
@@ -349,7 +349,7 @@ Another crucial last step that we have to take is **renaming our armature object
 
 There we go. Now, let's export our model. We don't want to include the original POW block, so we have a few options for excluding it from our export. Both options take advantage of a BRRES export setting called **Limit To**. One is to select the custom model, and then set **Limit To** to **Selected**, which will make it so that only selected objects (and their armature parents) are exported. The other is to hide the retail model & armature (which can be done in one click by holding **Shift** when hiding the armature) and then set **Limit To** to **Visible**, which will make it so that only visible objects (and their armature parents) are exported.
 
-With that, head to **File > Export > Binary Revolution Resource (.brres)**, choose the appropriate option for **Limit To**, and export. Then, for your future self's convenience, check the size of the exported file, add a bunch to that, and export again with padding. Our first export got us to 36.3 KB, so let's just pad to 100 for plenty of room to grow.
+With that, head to **File > Export > Binary Revolution Resource (.brres)**, choose the appropriate option for **Limit To**, and export. Then, for your future self's convenience, check the size of the exported file, add a bunch to that, and export again with padding. Our first export got us to 36.3 KB  (using BerryBush 1.0.0 - may differ in later versions), so let's just pad to 100 for plenty of room to grow.
 
 <img src="https://github.com/hayden0729/berrybush/blob/main/docs/getting-started/2/export-settings.png">
 
