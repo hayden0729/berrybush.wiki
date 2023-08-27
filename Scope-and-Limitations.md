@@ -10,7 +10,7 @@ That said, BerryBush is an addon for **Blender 3.3 LTS**. It's also known to wor
 
 # Current Limitations
 
-So far, the goal has been to release this addon as soon as it's reasonably stable and practical. It's at about point, but it still needs some work, and due to the complexity of Blender & variety in potential workflows, there are guaranteed to be bugs. Fixes and optimizations are the #1 concern for now, but in the meantime, here are the main currently known limitations. If a BRRES feature isn't mentioned here, you can assume it's supported to some degree.
+So far, the goal has been to release this addon as soon as it's reasonably stable and practical. It's at about point, but it still needs some work, and due to the complexity of Blender & variety in potential workflows, there are guaranteed to be bugs. Fixes and optimizations are always a concern, but in the meantime, here are the main currently known limitations. If a BRRES feature isn't mentioned here, you can assume it's supported to some degree.
 - Very large/complex meshes need to be manually split up in order to be exported. The exact size limit varies, but a rule to keep in mind for now is that meshes with less than 65,000 face corners should always be safe. If the limit is reached during export, there will be an error message and the export will be abandoned
 - Models containing multiple bones with the same name cannot be imported, and attempting to do so results in a message reading `IndexError: tuple index out of range` (note that there are no vanilla models with this property, so this only pertains to custom models created using other tools)
 - Certain material features (especially those that relate to lighting or indirect texturing) are not properly documented or reflected yet in the render engine
@@ -20,13 +20,10 @@ So far, the goal has been to release this addon as soon as it's reasonably stabl
 - Models using XSI bone conventions (unused in NSMBW) cannot be imported or exported
 - Little-endian BRRES files (unused in NSMBW) cannot be imported or exported
 - Bounding box information is not exported
+- Exported CHR & SRT animation data (particularly CHR) is highly bloated, meaning that exported files are often larger than necessary (optimizing this is a constant work in progress)
+- Import & export can be slow, complex CHR animations being the #1 culprit (again, a constant work in progress)
 
-Additionally, there are several areas that are currently lacking in optimization, but will receive improvements in the future. Here are the biggest examples:
-- Mesh data is often bloated to around 2-3x the size of data in retail files
-- CHR & SRT animation data is often similarly bloated, and can get significantly worse in some cases
-- The importer, exporter, & render engine can all be slow at times (complex CHR animations being the #1 culprit)
-
-The file size issues are particularly important, as they make models take up significantly more space than needed in the Wii's limited memory. Fow now, make sure to keep size in mind at all times when using BerryBush. Eventually, this won't be something to worry about quite as much.
+The file size issues are particularly important, as they make models take up significantly more space than needed in the Wii's limited memory. Fow now, make sure to keep size in mind at all times when using BerryBush. The **Merge Files** export option can be used to help with this. Eventually, this won't be something to worry about quite as much.
 
 ## Exporting Complex Rigs
 
