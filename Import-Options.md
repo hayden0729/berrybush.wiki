@@ -46,6 +46,10 @@ By default, imported animations are assumed to be related to other data within a
 
 One case where this is useful is for NSMBW's player animations, which are stored in a separate BRRES from the player models. To import these animations, you must first have a player model in your scene and then import the animations with this setting enabled.
 
+### Filter
+
+If a string is entered into this field, only animations with names containing that string will be imported.
+
 ### Frame Start
 
 This adds an offset in frames to all animation so that it can be imported according to your chosen starting frame.
