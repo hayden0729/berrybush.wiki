@@ -23,7 +23,7 @@ So far, the goal has been to release this addon as soon as it's reasonably stabl
 - Exported CHR & SRT animation data (particularly CHR) is highly bloated, meaning that exported files are often larger than necessary (optimizing this is a constant work in progress)
 - Import & export can be slow, complex CHR animations being the #1 culprit (again, a constant work in progress)
 
-The file size issues are particularly important, as they make models take up significantly more space than needed in the Wii's limited memory. Fow now, make sure to keep size in mind at all times when using BerryBush. The **Merge Files** export option can be used to help with this. Eventually, this won't be something to worry about quite as much.
+The file size issues are particularly important, as they make models take up significantly more space than needed in the Wii's limited memory. Fow now, make sure to keep size in mind at all times when using BerryBush. The [[Merge Files|Export-Options#merge-files]] export option can be used to help with this. Eventually, this won't be something to worry about quite as much.
 
 ## Exporting Complex Rigs
 
