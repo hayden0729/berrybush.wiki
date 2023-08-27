@@ -14,6 +14,18 @@ Optionally, export can be limited to only selected objects or only visible objec
 
 Export is scaled up by this factor. Recommended values are 16 for most models and 30 for worldmaps, as these values result in 1 "tile" being equivalent to 1 Blender unit.
 
+### Create Backup
+
+If enabled and a file with the with the same name as that being exported already exists, a backup of that file will be created.
+
+### Merge Files
+
+If enabled and a file with the with the same name as that being exported already exists, the exported file will be merged into that one. During merging, the existing BRRES is used as a base, and all of the sub-files (models, textures, animations, etc.) from the newly exported BRRES are added to it. If any sub-files in the new BRRES have the same names as sub-files from the old one, the old ones will be overwritten.
+
+This is useful for taking advantage of existing BRRES files without having to deal with the bloat that BerryBush normally adds during import & export. For instance, if you wanted to export a new model for Larry without replacing his animations, you could disable animation export and then merge with his original file. This saves a bunch of space that BerryBush would normally waste with its standard animation export, and it makes your workspace a little simpler since you don't have to worry about having all the animations there. (For the 200+ player animations, a workflow like this is a necessity, as you can now pick & choose which ones to export while leaving the rest alone)
+
+Note that any sub-files in the base BRRES with the same names as those being exported will be overwritten. Additionally, stuff from the base file will generally be left untouched, but if it uses BRRES features unsupported by BerryBush, it may still be modified. Be sure to make backups when using this feature!
+
 # Armatures & Geometry
 
 ### Apply Modifiers
