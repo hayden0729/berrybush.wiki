@@ -6,7 +6,7 @@
 
 This tool aims to provide an alternate workflow for NSMBW model editing, due to a lack of stability or straightforwardness in existing tools that were never created with this game in mind (namely, BrawlBox/BrawlCrate). However, though it may sometimes function as a full-on replacement for those tools, this will not be true in all cases. Conversion between Blender models and BRRES models is not a direct process in either direction, and while BerryBush aims to be the best tool suited for this conversion for NSMBW, BrawlCrate is still very handy for examining the precise contents of BRRES files throughout the process (just as long as you don't save any changes). Using both tools to verify one another is always recommended.
 
-That said, BerryBush is an addon for **Blender 3.3 LTS**. It's also known to work with **Blender 3.4**, though this may be less stable. It's been tested on **Windows** and **MacOS**, though it may work with other operating systems as well. If you're able to test it on something else, please feel free to reach out. Support for Blender 3.5+ is planned eventually, but not any time soon.
+That said, BerryBush is a cross-platform addon for **Blender 3.3 LTS**. It's also known to work with **Blender 3.4**, though this may be less stable. Support for Blender 3.5+ is planned eventually, but not any time soon.
 
 # Current Limitations
 
