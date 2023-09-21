@@ -10,8 +10,6 @@ That said, BerryBush is a cross-platform addon for **Blender 3.3 LTS**. It's als
 
 # Current Limitations
 
-So far, the goal has been to release this addon as soon as it's reasonably stable and practical. It's at about point, but it still needs some work, and due to the complexity of Blender & variety in potential workflows, there are guaranteed to be bugs. Fixes and optimizations are always a concern, but in the meantime, here are the main currently known limitations. If a BRRES feature isn't mentioned here, you can assume it's supported to some degree.
-- Very large/complex meshes need to be manually split up in order to be exported. The exact size limit varies, but a rule to keep in mind for now is that meshes with less than 65,000 face corners should always be safe. If the limit is reached during export, there will be an error message and the export will be abandoned
 - Models containing multiple bones with the same name cannot be imported, and attempting to do so results in a message reading `IndexError: tuple index out of range` (note that there are no vanilla models with this property, so this only pertains to custom models created using other tools)
 - Certain material features (especially those that relate to lighting or indirect texturing) are not properly documented or reflected yet in the render engine
 - Only the BRRES sub-file versions used in NSMBW are supported (11 for MDL, 3 for TEX, 3 for PLT, 5 for CHR, 4 for CLR, 4 for PAT, 5 for SRT, and 4 for VIS)
