@@ -115,7 +115,7 @@ The active image can be edited in greater detail under the **Active Image** tab.
 
 <img src="https://github.com/hayden0729/berrybush/blob/main/docs/image-active.png">
 
-It is **strongly recommended** to ensure that your images' heights and widths are always **powers of two**. There are occasions where vanilla NSMBW breaks this rule and gets away with it, but it often leads to graphical glitches, especially on console (if not on Dolphin). Additionally, it’s recommended to keep texture sizes as small as possible. The **maximum size allowed is 1024** on both axes, but the base game rarely goes this high. Images that exceed this size are rendered as pure black by BerryBush, but display on Dolphin or on console is undefined.
+It is **strongly recommended** to ensure that your images' dimensions are always **powers of two**. Images that violate this rule may seem fine in Dolphin, but will not render properly on console if wrap modes other than **Clamp** are used. Additionally, it’s recommended to keep texture sizes as small as possible. The **maximum size allowed is 1024** on both axes, but the base game rarely goes this high. Images that exceed this size are rendered as pure black by BerryBush, but display on Dolphin or on console is undefined.
 
 #### Mipmaps
 
