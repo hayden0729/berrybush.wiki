@@ -10,7 +10,7 @@ That said, BerryBush is a cross-platform addon for **Blender 3.3 LTS**. It's als
 
 # Current Limitations
 
-- Models containing multiple bones with the same name cannot be imported, and attempting to do so results in a message reading `IndexError: tuple index out of range` (note that there are no vanilla models with this property, so this only pertains to custom models created using other tools)
+- Models containing multiple bones with the same name cannot be imported, and must first be fixed in an external tool such as BrawlCrate (note that this only pertains to custom models, as there are no vanilla models with this property)
 - Certain material features (especially those that relate to lighting or indirect texturing) are not properly documented or reflected yet in the render engine
 - Only the BRRES sub-file versions used in NSMBW are supported (11 for MDL, 3 for TEX, 3 for PLT, 5 for CHR, 4 for CLR, 4 for PAT, 5 for SRT, and 4 for VIS)
 - The SCN sub-file format (used in 3 files in NSMBW's `Env` folder) and SHP sub-file format (unused in NSMBW) are unsupported, and get ignored on import (SCN support is planned, but SHP has a much lower priority)
@@ -18,14 +18,14 @@ That said, BerryBush is a cross-platform addon for **Blender 3.3 LTS**. It's als
 - Models using XSI bone conventions (unused in NSMBW) cannot be imported or exported
 - Little-endian BRRES files (unused in NSMBW) cannot be imported or exported
 - Bounding box information is not exported
-- Exported CHR & SRT animation data (particularly CHR) is highly bloated, meaning that exported files are often larger than necessary (optimizing this is a constant work in progress)
+- Exported CHR & SRT animation data (particularly CHR) is often larger than necessary (optimizing this is a constant work in progress)
 - Import & export can be slow, complex CHR animations being the #1 culprit (again, a constant work in progress)
 
-The file size issues are particularly important, as they make models take up significantly more space than needed in the Wii's limited memory. Fow now, make sure to keep size in mind at all times when using BerryBush. The [[Merge Files|Export-Options#merge-files]] export option can be used to help with this. Eventually, this won't be something to worry about quite as much.
+The file size issues are particularly important, as they make models take up more space than needed in the Wii's limited memory. Make sure to keep size in mind at all times. Export options such as [[Merge Files|Export-Options#merge-files]] can be used to help with this.
 
 ## Exporting Complex Rigs
 
-Due to the complexity of Blender's rigging system and the limits of the BRRES format, export of bone animations can be fundamentally lossy. More info on this topic is available [[ here | Animations#chr ]].
+Due to the complexity of Blender's rigging system and the limits of the BRRES format, export of bone animations can be fundamentally lossy in certain cases. More info on this topic is available [[ here | Animations#chr ]].
 
 ## Notes About Lighting
 
