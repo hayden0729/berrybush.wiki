@@ -26,8 +26,13 @@ This quick guide will walk you through the BerryBush installation process. First
 
 <img src="https://github.com/hayden0729/berrybush/blob/main/docs/install-save-prefs.png">
 
+BerryBush is now installed! You can disable it via the checkbox that you used to enable it.
+
 ***
 
-BerryBush is now installed! You can disable it via the checkbox that you used to enable it. To uninstall the addon entirely, you can click **▸** to expand its preferences and then press **Remove**. To install a new version, you can follow these same steps and the old installation will be overwritten.
+
+To uninstall the addon, you can click **▸** to expand its preferences and then press **Remove**.
+
+To install a new version, you can follow these same steps and the old installation will be overwritten. **Be sure to restart Blender** after updating to ensure the new version is loaded properly.
 
 You can proceed [[ here | Getting-Started ]] to start learning the basics.
