@@ -33,6 +33,6 @@ BerryBush is now installed! You can disable it via the checkbox that you used to
 
 To uninstall the addon, you can click **▸** to expand its preferences and then press **Remove**.
 
-To install a new version, you can follow these same steps and the old installation will be overwritten. **Be sure to restart Blender** after updating to ensure the new version is loaded properly.
+To update to a new version, you can follow these same steps and the old installation will be overwritten. **Be sure to restart Blender** after updating to ensure the new version is loaded properly.
 
 You can proceed [[ here | Getting-Started ]] to start learning the basics.
